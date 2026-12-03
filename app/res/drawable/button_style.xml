@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MOD v16: MD 风格顶部按钮——默认透明，按下浅蓝灰圆角底，无灰边框 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFE3EDF5" />
+            <corners android:radius="20.0dip" />
+            <padding android:left="12.0dip" android:top="5.0dip" android:right="12.0dip" android:bottom="5.0dip" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFE3EDF5" />
+            <corners android:radius="20.0dip" />
+            <padding android:left="12.0dip" android:top="5.0dip" android:right="12.0dip" android:bottom="5.0dip" />
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+            <corners android:radius="20.0dip" />
+            <padding android:left="12.0dip" android:top="5.0dip" android:right="12.0dip" android:bottom="5.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+            <corners android:radius="20.0dip" />
+            <padding android:left="12.0dip" android:top="5.0dip" android:right="12.0dip" android:bottom="5.0dip" />
+        </shape>
+    </item>
+</selector>

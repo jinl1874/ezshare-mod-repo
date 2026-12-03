@@ -1,0 +1,94 @@
+.class Lcom/aviary/android/feather/sdk/panels/BlemishPanel$1;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/os/Handler$Callback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+
+
+# direct methods
+.method constructor <init>(Lcom/aviary/android/feather/sdk/panels/BlemishPanel;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel$1;->this$0:Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public handleMessage(Landroid/os/Message;)Z
+    .locals 1
+
+    iget v0, p1, Landroid/os/Message;->what:I
+
+    sparse-switch v0, :sswitch_data_0
+
+    :cond_0
+    :goto_0
+    const/4 v0, 0x0
+
+    return v0
+
+    :sswitch_0
+    iget-object v0, p0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel$1;->this$0:Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+
+    invoke-virtual {v0}, Lcom/aviary/android/feather/sdk/panels/BlemishPanel;->onProgressStart()V
+
+    goto :goto_0
+
+    :sswitch_1
+    iget-object v0, p0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel$1;->this$0:Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+
+    invoke-virtual {v0}, Lcom/aviary/android/feather/sdk/panels/BlemishPanel;->onProgressEnd()V
+
+    goto :goto_0
+
+    :sswitch_2
+    iget-object v0, p0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel$1;->this$0:Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+
+    invoke-virtual {v0}, Lcom/aviary/android/feather/sdk/panels/BlemishPanel;->isActive()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel$1;->this$0:Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+
+    iget-object v0, v0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel;->mImageView:Lit/sephiroth/android/library/imagezoom/ImageViewTouch;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel$1;->this$0:Lcom/aviary/android/feather/sdk/panels/BlemishPanel;
+
+    iget-object v0, v0, Lcom/aviary/android/feather/sdk/panels/BlemishPanel;->mImageView:Lit/sephiroth/android/library/imagezoom/ImageViewTouch;
+
+    invoke-virtual {v0}, Lit/sephiroth/android/library/imagezoom/ImageViewTouch;->postInvalidate()V
+
+    goto :goto_0
+
+    nop
+
+    :sswitch_data_0
+    .sparse-switch
+        0x4 -> :sswitch_0
+        0x5 -> :sswitch_1
+        0xc -> :sswitch_2
+    .end sparse-switch
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/include_title" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_alignParentTop="true" layout="@layout/include_title" />
+    <EditText android:textSize="@dimen/txt_seventeen" android:textColor="@color/text_color" android:textColorHint="@color/light_gray" android:gravity="left" android:layout_gravity="center" android:id="@id/feedback" android:background="@color/white" android:padding="@dimen/padding_eight" android:layout_width="fill_parent" android:layout_height="120.0dip" android:layout_marginTop="25.0dip" android:text="" android:maxLength="500" android:layout_below="@id/include_title" />
+</RelativeLayout>

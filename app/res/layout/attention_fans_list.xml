@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/select_pic_topbar" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="32.0dip">
+        <com.lzeal.ezshare.view.GobackView android:id="@id/pic_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="#ff546e7a" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全部关注" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <View android:id="@id/top_line" android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_below="@id/select_pic_topbar" />
+    <com.lzeal.ezshare.social.square.PullDownView android:id="@id/down_view" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/top_line" />
+</RelativeLayout>

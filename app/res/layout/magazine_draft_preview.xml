@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/magazine_edit_top" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <com.lzeal.ezshare.view.GobackView android:gravity="center" android:id="@id/magazine_back" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+        <com.lzeal.ezshare.view.GobackView android:gravity="center" android:id="@id/magazine_share" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginRight="@dimen/top_bar_common_margin_value" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.30000007dip" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/progress_bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="200.0dip">
+        <ProgressBar android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/loadingstyle" />
+        <TextView android:textSize="14.0dip" android:textColor="@android:color/black" android:layout_gravity="center_horizontal" android:id="@id/loading_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="正在拼命加载中……" />
+    </LinearLayout>
+    <WebView android:id="@id/webview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

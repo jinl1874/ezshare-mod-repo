@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@null" android:layout_width="267.0dip" android:layout_height="165.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/btn_corner_white_micro" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="17.0dip" android:textColor="#ff546e7a" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="33.0dip" android:layout_marginLeft="9.0dip" android:text="@string/add_music" />
+        <View android:background="#ff546e7a" android:layout_width="fill_parent" android:layout_height="0.70000005dip" />
+        <EditText android:textSize="15.0dip" android:textColor="#ff546e7a" android:id="@id/share_music_edit" android:background="@drawable/shape" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="9.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="9.0dip" android:singleLine="true" />
+        <Button android:textSize="15.0dip" android:textColor="@drawable/btn_color_text_normal" android:id="@id/share_music_local" android:background="@drawable/btn_corner_micro" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="9.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="9.0dip" android:text="@string/add_local_music" />
+        <View android:background="#ff546e7a" android:layout_width="fill_parent" android:layout_height="0.70000005dip" android:layout_marginTop="7.0dip" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginLeft="5.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="5.0dip">
+            <Button android:textSize="15.0dip" android:textColor="#ffc11924" android:id="@id/share_music_ok" android:background="@drawable/button_click" android:layout_width="130.0dip" android:layout_height="fill_parent" android:text="@string/ok" android:lines="1" />
+            <View android:background="#ff546e7a" android:layout_width="0.70000005dip" android:layout_height="fill_parent" />
+            <Button android:textSize="15.0dip" android:textColor="#ffc11924" android:gravity="center" android:id="@id/share_music_cancel" android:background="@drawable/button_click" android:layout_width="130.0dip" android:layout_height="fill_parent" android:text="@string/cancel" android:lines="1" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

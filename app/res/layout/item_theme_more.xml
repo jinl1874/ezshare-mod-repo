@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tudur.view.RoundAngleImageView android:id="@id/image_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:scaleType="centerCrop" app:roundWidth="10.0dip" app:roundHeight="10.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="5.0dip" android:text="圣诞夜里合家欢" android:maxLines="2" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" style="@style/text_shadow" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:id="@id/liulan" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1236人浏览" android:layout_below="@id/title" android:layout_alignLeft="@id/title" style="@style/text_shadow" />
+    <RelativeLayout android:id="@id/tag_layout" android:background="@drawable/textview_background" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/biaoqian_view" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/biaoqian" android:scaleType="centerInside" android:layout_centerVertical="true" />
+        <TextView android:textColor="#ffffffff" android:id="@id/biaoqian_text" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginLeft="2.0dip" android:text="圣诞大餐" android:includeFontPadding="false" android:layout_toRightOf="@id/biaoqian_view" android:layout_centerVertical="true" style="@style/text_shadow" />
+    </RelativeLayout>
+</RelativeLayout>

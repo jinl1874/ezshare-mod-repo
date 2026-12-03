@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:layout_gravity="center_horizontal" android:id="@id/reg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="账号注册/登陆" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/ezshare_setting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="易享派设置" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/message_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="消息列表" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/jp_soft" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="精品软件" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/helping_pager" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="帮助" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/foucs_us" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="关注我们" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/tj_us" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="推荐我们" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/check_update" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:text="检查更新" />
+</LinearLayout>

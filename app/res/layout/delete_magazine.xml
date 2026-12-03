@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/btn_corner_white_micro" android:layout_width="267.0dip" android:layout_height="83.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0dip" android:textColor="#ff546e7a" android:gravity="center" android:id="@id/texttitle" android:layout_width="fill_parent" android:layout_height="48.0dip" android:text="微杂志删除后不可找回，是否删除？" />
+    <View android:background="#ff546e7a" android:layout_width="fill_parent" android:layout_height="0.70000005dip" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="33.0dip" android:layout_marginLeft="5.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="5.0dip">
+        <Button android:textSize="15.0dip" android:textColor="#ffc11924" android:id="@id/cancle" android:background="@drawable/button_click" android:layout_width="130.0dip" android:layout_height="fill_parent" android:text="取消" android:lines="1" />
+        <View android:background="#ff546e7a" android:layout_width="0.70000005dip" android:layout_height="fill_parent" />
+        <Button android:textSize="15.0dip" android:textColor="#ffc11924" android:gravity="center" android:id="@id/delete" android:background="@drawable/button_click" android:layout_width="130.0dip" android:layout_height="fill_parent" android:text="确定" android:lines="1" />
+    </LinearLayout>
+</LinearLayout>

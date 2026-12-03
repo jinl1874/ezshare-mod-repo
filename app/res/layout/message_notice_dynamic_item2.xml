@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tudur.view.CircularImage android:id="@id/avatar" android:layout_width="46.0dip" android:layout_height="46.0dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:contentDescription="@null" />
+    <TextView android:textSize="18.0sp" android:textColor="#ff1c5170" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="30.0dip" android:text="New Text" android:lines="1" android:layout_toRightOf="@id/avatar" android:layout_alignTop="@id/avatar" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/content_container" android:background="#ffefeff4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="25.0dip" android:layout_below="@id/title" android:layout_alignLeft="@id/title">
+        <com.tudur.view.CircularImage android:layout_gravity="center_vertical" android:id="@id/content_avatar" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="centerCrop" android:contentDescription="@null" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="25.0dip" android:text="NewTextTextTextTextTextTextTextTextTextTextText" android:lines="2" />
+    </LinearLayout>
+    <TextView android:textColor="#ffaaaaaa" android:id="@id/date" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="刚刚" android:lines="1" android:layout_below="@id/content_container" android:layout_alignLeft="@id/content_container" />
+</RelativeLayout>

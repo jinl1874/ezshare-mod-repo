@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tudur.view.CircularImage android:id="@id/auther_bg" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginLeft="25.0dip" android:layout_marginTop="5.0dip" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/cover" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="15.0dip" android:layout_alignParentRight="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:layout_toLeftOf="@id/cover" android:layout_toRightOf="@id/auther_bg">
+        <TextView android:textSize="@dimen/txt_fifteen" android:textColor="#ff1d506d" android:id="@id/comment_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/txt_fourteen" android:textColor="#ffcecece" android:id="@id/comment_str" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" />
+        <TextView android:textSize="@dimen/txt_twelve" android:textColor="#ffdedede" android:id="@id/create_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/txt_fifteen" android:textColor="#ff1d506d" android:id="@id/comment" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

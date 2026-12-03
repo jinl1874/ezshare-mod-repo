@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/magazine_title_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0dip" android:textColor="@color/white" android:id="@id/magazine_bgcolor_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:layout_marginBottom="@dimen/padding_forty" android:text="@string/magazine_menu_bg_color" />
+    <GridView android:gravity="center" android:layout_gravity="center" android:id="@id/magazine_bgcolor_gridview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@color/lucency" android:numColumns="4" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Button android:id="@id/magazine_bgcolor_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_forty" android:text="@string/ok" style="@style/pop_menu_button_style" />
+        <Button android:id="@id/magazine_bgcolor_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="80.0dip" android:layout_marginTop="@dimen/padding_forty" android:text="@string/cancel" style="@style/pop_menu_button_style" />
+    </LinearLayout>
+</LinearLayout>

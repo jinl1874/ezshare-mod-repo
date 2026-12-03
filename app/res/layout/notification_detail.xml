@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/select_pic_topbar" />
+    <View android:id="@id/main_view1" android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <WebView android:id="@id/noti_detail_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

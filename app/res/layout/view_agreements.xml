@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@color/white" android:layout_width="320.0dip" android:layout_height="450.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="5.0dip" android:text="免责声明" />
+    <WebView android:id="@id/webview" android:layout_width="fill_parent" android:layout_height="360.0dip" android:layout_margin="5.0dip" />
+    <View android:id="@id/line_view1" android:background="#ffc5c5c5" android:layout_width="fill_parent" android:layout_height="1.5dip" />
+    <TextView android:textSize="18.0sp" android:textColor="#ff1e90ff" android:gravity="center" android:id="@id/btn_ok" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginBottom="5.0dip" android:text="知道了" />
+</LinearLayout>

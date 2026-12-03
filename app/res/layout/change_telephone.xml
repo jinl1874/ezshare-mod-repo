@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#fff7f9fc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="14.0dip" android:textColor="#ffcecece" android:textColorHint="#ffcecece" android:id="@id/tel_id" android:background="@drawable/text_bg" android:paddingLeft="5.0dip" android:layout_width="261.0dip" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:hint="新手机号码" android:digits="\ 0123456789" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll" android:layout_width="261.0dip" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:layout_below="@id/tel_id" android:layout_centerHorizontal="true">
+        <EditText android:textSize="14.0dip" android:textColor="#ffcecece" android:textColorHint="#ffcecece" android:id="@id/yanz_id" android:background="@drawable/text_bg" android:paddingLeft="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="验证码" android:digits="\ 0123456789" android:layout_weight="1.0" />
+        <com.lzeal.ezshare.social.mine.TimeButton android:textSize="13.0sp" android:textColor="#ff546e7a" android:id="@id/get_yanz" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+    <EditText android:textSize="14.0dip" android:textColor="#ffcecece" android:textColorHint="#ffcecece" android:id="@id/scr_id" android:background="@drawable/text_bg" android:paddingLeft="5.0dip" android:layout_width="261.0dip" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:hint="密码" android:digits="0123456789abcdefghijklmnopqrstuvwxyz_" android:layout_below="@id/ll" android:layout_centerHorizontal="true" android:inputType="textPassword" />
+    <EditText android:textSize="14.0dip" android:textColor="#ffcecece" android:textColorHint="#ffcecece" android:id="@id/agian_scr_id" android:background="@drawable/text_bg" android:paddingLeft="5.0dip" android:layout_width="261.0dip" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:hint="再次输入密码" android:digits="0123456789abcdefghijklmnopqrstuvwxyz_" android:layout_below="@id/scr_id" android:layout_centerHorizontal="true" android:inputType="textPassword" />
+    <View android:id="@id/view" android:background="#ff546e7a" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="10.0dip" android:layout_below="@id/agian_scr_id" />
+    <LinearLayout android:orientation="horizontal" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_below="@id/view">
+        <Button android:textColor="#ffcd1022" android:id="@id/settingBackground" android:background="#fff7f9fc" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="确定" android:layout_weight="1.0" />
+        <View android:background="#ff546e7a" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+        <Button android:textColor="#ffcd1022" android:id="@id/cancelBackground" android:background="#fff7f9fc" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/cancel" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aviary_crop_labels">
+        <item>@string/feather_original</item>
+        <item>@string/feather_square</item>
+        <item>@string/feather_custom</item>
+        <item>3:2</item>
+        <item>4:3</item>
+        <item>5:3</item>
+        <item>5:4</item>
+        <item>6:4</item>
+        <item>6:5</item>
+        <item>7:5</item>
+        <item>14:11</item>
+        <item>16:9</item>
+        <item>16:10</item>
+        <item>2.35:1</item>
+    </string-array>
+    <string-array name="aviary_crop_values">
+        <item>-1:-1</item>
+        <item>1:1</item>
+        <item>0:0</item>
+        <item>3:2</item>
+        <item>4:3</item>
+        <item>5:3</item>
+        <item>5:4</item>
+        <item>6:4</item>
+        <item>6:5</item>
+        <item>7:5</item>
+        <item>14:11</item>
+        <item>16:9</item>
+        <item>16:10</item>
+        <item>235:100</item>
+    </string-array>
+    <integer-array name="aviary_draw_brush_sizes">
+        <item>2</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+    </integer-array>
+    <integer-array name="aviary_draw_fill_colors">
+        <item>0x00000000</item>
+        <item>0xFF000000</item>
+        <item>0xFFFFFFFF</item>
+        <item>0xFFFF0000</item>
+        <item>0xFFFF5500</item>
+        <item>0xFFFFA300</item>
+        <item>0xFFFFFF00</item>
+        <item>0xFF65CE00</item>
+        <item>0xFF008903</item>
+        <item>0xFF007C53</item>
+        <item>0xFF00C3FF</item>
+        <item>0xFF0049FF</item>
+        <item>0xFF001B8C</item>
+        <item>0xFF8900A5</item>
+        <item>0xFFD30060</item>
+        <item>0xFF693300</item>
+        <item>0xFF7A6946</item>
+        <item>0xFF486D7C</item>
+        <item>0xFFFFB8CB</item>
+        <item>0xFF545454</item>
+        <item>0xFFA8A8A8</item>
+        <item>0x00000000</item>
+    </integer-array>
+    <integer-array name="aviary_single_tap_spot_brush_sizes">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+    </integer-array>
+    <integer-array name="aviary_spot_brush_sizes">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+    </integer-array>
+    <integer-array name="aviary_text_fill_colors">
+        <item>0xFF000000</item>
+        <item>0xFFFFFFFF</item>
+        <item>0xFFFF0000</item>
+        <item>0xFFFF5500</item>
+        <item>0xFFFFA300</item>
+        <item>0xFFFFFF00</item>
+        <item>0xFF65CE00</item>
+        <item>0xFF008903</item>
+        <item>0xFF007C53</item>
+        <item>0xFF00C3FF</item>
+        <item>0xFF0049FF</item>
+        <item>0xFF001B8C</item>
+        <item>0xFF8900A5</item>
+        <item>0xFFD30060</item>
+        <item>0xFF693300</item>
+        <item>0xFF7A6946</item>
+        <item>0xFF486D7C</item>
+        <item>0xFFFFB8CB</item>
+        <item>0xFF545454</item>
+        <item>0xFFA8A8A8</item>
+    </integer-array>
+    <string-array name="entries_list_preference">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+    </string-array>
+    <string-array name="entriesvalue_list_preference">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+    </string-array>
+    <string-array name="file_sort_text">
+        <item>@string/sort_name_up</item>
+        <item>@string/sort_name_down</item>
+        <item>@string/sort_date_up</item>
+        <item>@string/sort_date_down</item>
+        <item>@string/sort_size_up</item>
+        <item>@string/sort_size_down</item>
+        <item>@string/sort_type_up</item>
+        <item>@string/sort_type_down</item>
+    </string-array>
+    <array name="magazine_bgcolor_list">
+        <item>@color/magazine_edit_bgcolor1</item>
+        <item>@color/magazine_edit_bgcolor2</item>
+        <item>@color/magazine_edit_bgcolor3</item>
+        <item>@color/magazine_edit_bgcolor4</item>
+        <item>@color/magazine_edit_bgcolor5</item>
+        <item>@color/magazine_edit_bgcolor6</item>
+        <item>@color/magazine_edit_bgcolor7</item>
+        <item>@color/magazine_edit_bgcolor8</item>
+        <item>@color/magazine_edit_bgcolor9</item>
+        <item>@color/magazine_edit_bgcolor10</item>
+        <item>@color/magazine_edit_bgcolor11</item>
+        <item>@color/magazine_edit_bgcolor12</item>
+    </array>
+    <string-array name="magazine_bgcolor_value_list">
+        <item>rgba(255, 255, 255, 0.9)</item>
+        <item>rgba(0, 0, 0, 0.9)</item>
+        <item>rgba(255, 255, 1, 0.9)</item>
+        <item>rgba(255, 192, 1, 0.9)</item>
+        <item>rgba(146, 209, 79, 0.9)</item>
+        <item>rgba(1, 176, 81, 0.9)</item>
+        <item>rgba(1, 176, 241, 0.9)</item>
+        <item>rgba(0, 113, 193, 0.9)</item>
+        <item>rgba(112, 48, 160, 0.9)</item>
+        <item>rgba(254, 0, 0, 0.9)</item>
+        <item>rgba(193, 0, 1, 0.9)</item>
+        <item>rgba(1, 32, 97, 0.9)</item>
+    </string-array>
+    <array name="message_notice_icons">
+        <item>@drawable/icon_new_friend</item>
+        <item>@drawable/icon_new_message</item>
+        <item>@drawable/icon_new_like</item>
+        <item>@drawable/ic_message</item>
+        <item>@drawable/icon_new_notification</item>
+    </array>
+</resources>

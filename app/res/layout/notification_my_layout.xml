@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="#ff213125" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/notification_image" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_centerVertical="true" />
+    <TextView android:textSize="17.0dip" android:textColor="#ffffffff" android:id="@id/notification_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/notification_image" />
+    <TextView android:textColor="#ffaaaaaa" android:id="@id/notification_message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/notification_image" android:layout_below="@id/notification_title" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#fff5f5f5" android:layout_width="fill_parent" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tudur.view.CircularImage android:id="@id/author_icon" android:layout_width="49.0dip" android:layout_height="49.0dip" android:layout_marginLeft="20.0dip" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff185371" android:id="@id/author_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="" android:layout_toRightOf="@id/author_icon" android:layout_centerVertical="true" />
+    <Button android:textSize="13.0dip" android:textColor="#ffffffff" android:id="@id/btn_attention" android:background="@drawable/attention_selector" android:layout_width="50.0dip" android:layout_height="25.0dip" android:layout_marginRight="10.0dip" android:text="关注" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:id="@id/favor_unit_line" android:background="#ffe7e7e7" android:layout_width="fill_parent" android:layout_height="0.100000024dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/local_item" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/local_image" android:background="@drawable/img_back" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/local_item_video" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/video_play_thumb" android:scaleType="center" android:layout_alignLeft="@id/local_image" android:layout_alignTop="@id/local_image" android:layout_centerInParent="true" />
+    <TextView android:textSize="12.5sp" android:textColor="#ff000000" android:gravity="center" android:id="@id/local_video_name" android:background="#88ffffff" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_alignBottom="@id/local_image" />
+    <CheckBox android:id="@id/local_checked" android:background="@drawable/checkbox_background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:button="@drawable/checked_selector" android:layout_alignLeft="@id/local_image" android:layout_alignTop="@id/local_image" />
+    <ImageView android:id="@id/local_checked_sign" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:src="@drawable/checkbox_sign" android:layout_alignRight="@id/local_image" android:layout_alignBottom="@id/local_image" />
+    <ImageView android:id="@id/local_current_folder" android:background="@drawable/bg_current_folder" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

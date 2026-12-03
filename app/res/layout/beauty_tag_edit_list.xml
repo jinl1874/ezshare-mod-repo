@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dip" android:textColor="#ff37474f" android:gravity="center" android:id="@id/share_select_title" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="50.0dip" android:text="@string/setting_tab" />
+    <View android:id="@id/line1" android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/share_select_title" />
+    <com.stay.pull.lib_bak.PullToRefreshListView android:id="@id/share_refresh_listview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@color/light_text_setting" android:layout_below="@id/line1" />
+</RelativeLayout>

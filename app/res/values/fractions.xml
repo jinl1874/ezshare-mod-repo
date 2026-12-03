@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="aviary_overlay_stickers_text_width">39.999996%p</fraction>
+    <fraction name="aviary_overlay_blemish_text1_width">35.000004%p</fraction>
+    <fraction name="aviary_overlay_blemish_text2_width">35.000004%p</fraction>
+    <fraction name="aviary_overlay_blemish_text3_width">90.0%p</fraction>
+    <fraction name="aviary_overlay_blemish_text4_width">70.00001%p</fraction>
+    <fraction name="aviary_overlay_overlay_text_width">60.000004%p</fraction>
+    <fraction name="aviary_store_detail_image_height_ratio">59.000004%p</fraction>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dip" android:textColor="@color/text_setting" android:gravity="center" android:id="@id/ezshare_setting_title" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="ezShare设置" />
+    <View android:id="@id/ezshare_setting_line" android:background="#ffaaaaaa" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/ezshare_setting_title" />
+    <ScrollView android:paddingBottom="10.0dip" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginRight="9.0dip" android:layout_below="@id/ezshare_setting_line">
+        <TableLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:stretchColumns="1" android:shrinkColumns="1">
+            <TableRow android:gravity="center" android:id="@id/st_puzzle" android:background="@drawable/preference_single_item" android:clickable="true" android:layout_marginTop="20.0dip" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/puzzle" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_auto_push" android:background="@drawable/preference_first_item" android:clickable="true" android:layout_marginTop="20.0dip" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/auto_post" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_your_ezshare_setting" android:background="@drawable/preference_last_item" android:clickable="true">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/enter_card_setting" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_edit_view_setting" android:background="@drawable/preference_first_item" android:clickable="true" android:layout_marginTop="20.0dip" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/edit_view_setting" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_setting_save" android:background="@drawable/preference_item" android:clickable="true">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/setting_save_file_sdcard" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_setting_sort" android:background="@drawable/preference_last_item" android:clickable="true">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/setting_folder_sort" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_setting_help" android:background="@drawable/preference_first_item" android:clickable="true" android:layout_marginTop="20.0dip" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/help" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_setting_cache" android:background="@drawable/preference_item" android:clickable="true" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/clear_cache" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_setting_version" android:background="@drawable/preference_item" android:clickable="true" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/check_new_version" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_about_us" android:background="@drawable/preference_item" android:clickable="true" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/about_ezshare" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_setting_privacy" android:background="@drawable/preference_item" android:clickable="true">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/privacy" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/st_setting_feedback" android:background="@drawable/preference_last_item" android:clickable="true">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/feedback" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+        </TableLayout>
+    </ScrollView>
+</RelativeLayout>

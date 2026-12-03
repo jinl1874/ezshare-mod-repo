@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="@dimen/txt_fourteen" android:textColor="@color/gray" android:gravity="center|left|top" android:id="@id/et_magazine_textedit" android:background="#d9ffffff" android:layout_width="fill_parent" android:layout_height="150.0dip" />
+    <View android:background="#ff888888" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tab_content" android:background="#d9ffffff" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/txt_sixteen" android:textColor="@color/square_tab_unselected" android:gravity="center" android:id="@id/btn_edit_font" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_edit_font" android:layout_centerInParent="true" />
+            <View android:id="@id/view1" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="2.0dip" android:layout_alignLeft="@id/btn_edit_font" android:layout_alignRight="@id/btn_edit_font" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/txt_sixteen" android:textColor="@color/square_tab_unselected" android:gravity="center" android:id="@id/btn_edit_color" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_edit_color" android:layout_centerInParent="true" />
+            <View android:id="@id/view2" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="2.0dip" android:layout_alignLeft="@id/btn_edit_color" android:layout_alignRight="@id/btn_edit_color" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/txt_sixteen" android:textColor="@color/square_tab_unselected" android:gravity="center" android:id="@id/btn_edit_animation" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_edit_animation" android:layout_centerInParent="true" />
+            <View android:id="@id/view3" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="2.0dip" android:layout_alignLeft="@id/btn_edit_animation" android:layout_alignRight="@id/btn_edit_animation" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/txt_sixteen" android:textColor="@color/square_tab_selected" android:id="@id/btn_edit_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_edit_ok" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <HorizontalScrollView android:id="@id/horizontal_scrollview" android:background="#d9d5d5d5" android:layout_width="fill_parent" android:layout_height="100.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <GridView android:id="@id/gridview" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>

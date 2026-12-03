@@ -1,0 +1,22 @@
+# 构建产物
+*.apk
+*.zip
+*.idsig
+.build/
+build/
+app/build/
+
+# 系统/编辑器文件
+.DS_Store
+Thumbs.db
+*.iml
+.idea/
+.vscode/
+*.swp
+
+# 本地构建工具(体积大,按需自行放置)
+tools/build-tools/
+tools/apktool.jar
+
+# 签名密钥（仅本地保留，禁止提交）
+keystore/

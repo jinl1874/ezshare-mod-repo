@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/more_theme_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/select_pic_topbar" layout="@layout/select_pic_topbar" />
+    <View android:id="@id/top_line" android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.30000007dip" />
+    <com.handmark.pulltorefresh.library.PullToRefreshGridView android:id="@id/pull_grid_theme_more" android:layout_width="fill_parent" android:layout_height="fill_parent" android:horizontalSpacing="5.0dip" android:verticalSpacing="5.0dip" android:numColumns="2" ptr:ptrRefreshableViewBackground="@color/white" ptr:ptrHeaderBackground="@color/white" ptr:ptrHeaderTextColor="@color/black" ptr:ptrHeaderSubTextColor="@color/black" ptr:ptrMode="both" ptr:ptrShowIndicator="false" ptr:ptrAnimationStyle="flip" ptr:ptrScrollingWhileRefreshingEnabled="true" ptr:ptrListViewExtrasEnabled="false" xmlns:ptr="http://schemas.android.com/apk/res-auto" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/progress_bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="200.0dip">
+        <ProgressBar android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/loadingstyle" />
+        <TextView android:textSize="14.0dip" android:textColor="@android:color/black" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="正在拼命加载中……" />
+    </LinearLayout>
+</LinearLayout>

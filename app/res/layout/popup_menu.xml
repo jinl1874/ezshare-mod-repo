@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/popup_menu_bg" android:background="#7d000000" android:padding="@dimen/padding_twenty" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/popup_menu_item" android:background="@drawable/popup_menu_bg" android:layout_marginTop="0.0dip" style="@style/layout_bg" />
+    <LinearLayout android:background="@drawable/popup_menu_bg" style="@style/layout_bg">
+        <LinearLayout android:id="@id/popup_menu_cancel" android:background="@null" style="@style/layout_bg_item">
+            <TextView android:textColor="@color/lowblue" android:gravity="center" android:text="@string/cancel" style="@style/layout_txt_no_icon" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

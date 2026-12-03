@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_pintu_poster_choose" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:layout_above="@id/layout_pintu_picFunction" android:layout_below="@id/topbar"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/btn_pintu_laststyle" android:background="@drawable/btn_turn_left_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <RelativeLayout android:id="@id/poster_layoutview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="1.0dip" android:layout_marginRight="1.0dip" android:layout_toLeftOf="@id/btn_pintu_nextstyle" android:layout_toRightOf="@id/btn_pintu_laststyle" />
+    <Button android:id="@id/btn_pintu_nextstyle" android:background="@drawable/btn_turn_right_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="1.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

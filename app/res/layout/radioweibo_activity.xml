@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <WebView android:id="@id/vadio_name" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/no_net_show" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="100.0dip">
+        <ImageView android:id="@id/image_no_wifi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/pai_no_wifi" android:scaleType="centerInside" />
+        <TextView android:textSize="16.0dip" android:textColor="#ff546e7a" android:layout_gravity="center_horizontal" android:id="@id/progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="数据加载失败，请检查网络连接" />
+    </LinearLayout>
+</RelativeLayout>

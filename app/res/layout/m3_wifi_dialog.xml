@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingTop="4.0dip" android:paddingBottom="2.0dip">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+        android:text="@string/setting_wifi_connection" android:textColor="#ff1a1c1e" android:textSize="16.0sp"
+        android:lineSpacingExtra="3.0dip" android:paddingLeft="6.0dip" android:paddingRight="6.0dip"
+        android:paddingBottom="20.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="right|center_vertical">
+        <Button android:id="@id/m3_wifi_cancel" android:layout_width="wrap_content" android:layout_height="42.0dip"
+            android:minWidth="76.0dip" android:background="@drawable/m3_dialog_btn_bg" android:text="@string/cancel"
+            android:textColor="#ff2e6b96" android:textSize="14.0sp" android:layout_marginRight="4.0dip" />
+        <Button android:id="@id/m3_wifi_ok" android:layout_width="wrap_content" android:layout_height="42.0dip"
+            android:minWidth="76.0dip" android:background="@drawable/m3_dialog_btn_bg" android:text="@string/setting_tab"
+            android:textColor="#ff2e6b96" android:textSize="14.0sp" android:textStyle="bold" android:layout_marginLeft="4.0dip" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/arrow_left" android:layout_width="10.0dip" android:layout_height="20.0dip" android:layout_marginLeft="3.0dip" android:src="@drawable/arrow_left" android:scaleType="fitXY" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <com.tudur.view.PageViewFlipper android:id="@id/page_viewflipper" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/arrow_right" android:layout_width="10.0dip" android:layout_height="20.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/arrow_right" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

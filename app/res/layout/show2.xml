@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/show2" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/framelayout1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/imageview1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:orientation="vertical" android:id="@id/imageviewLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tudur.ui.activity.magazine.classic.DrawEditView android:textColor="#ff546e7a" android:id="@id/useredit" android:background="@drawable/shape" android:padding="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:maxHeight="240.0dip" android:minHeight="40.0dip" android:hint="请输入编辑文字" />
+            <ImageButton android:layout_gravity="right" android:id="@id/new_add_text" android:background="@drawable/new_add_text" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="14.0dip" android:layout_marginRight="14.0dip" android:layout_below="@id/line" />
+        </LinearLayout>
+    </FrameLayout>
+    <EditText android:textColor="#ff546e7a" android:id="@id/drawEdit" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="18.0dip" android:editable="false" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:weightSum="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/adsFl" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:orientation="vertical" android:id="@id/splash_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/view1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/loading" android:scaleType="centerCrop" />
+    </FrameLayout>
+    <ImageView android:id="@id/view2" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

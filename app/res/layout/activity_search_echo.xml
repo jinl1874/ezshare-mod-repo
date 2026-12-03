@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="35.0dip">
+        <com.lzeal.ezshare.view.GobackView android:id="@id/btn_echo_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="#ffe7e7e7" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <RelativeLayout android:background="#fff5f5f5" android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="5.0dip" android:layout_centerInParent="true">
+            <Button android:id="@id/search" android:background="@drawable/search" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <EditText android:textSize="@dimen/txt_fifteen" android:textColor="#ff8b8b8b" android:textColorHint="#ff8b8b8b" android:id="@id/echo_edit" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:hint="搜索图朵用户" android:singleLine="true" android:layout_toLeftOf="@id/search" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:background="#ffe7e7e7" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ListView android:layout_gravity="center" android:id="@id/country_lvcountry" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" />
+        <com.tudur.view.LetterListView android:layout_gravity="center|right" android:id="@id/echo_list_letter" android:layout_width="30.0dip" android:layout_height="fill_parent" />
+        <RelativeLayout android:id="@id/search_result_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" />
+    </FrameLayout>
+</LinearLayout>

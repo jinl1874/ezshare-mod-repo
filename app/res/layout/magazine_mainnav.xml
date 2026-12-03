@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/include_title_txt" android:textColor="@color/square_text" android:gravity="center" android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="微杂志制作" />
+    <ImageView android:id="@id/magazine_danyi" android:background="@drawable/magazine_danyi" android:layout_width="fill_parent" android:layout_height="0.0dip" android:src="@drawable/icon_danyi" android:scaleType="center" android:layout_weight="1.0" />
+    <ImageView android:id="@id/magazine_taotu" android:background="@drawable/magazine_taotu" android:layout_width="fill_parent" android:layout_height="0.0dip" android:src="@drawable/icon_taotu" android:scaleType="center" android:layout_weight="1.0" />
+    <ImageView android:id="@id/magazine_classic" android:background="@drawable/magazine_classic" android:layout_width="fill_parent" android:layout_height="0.0dip" android:src="@drawable/icon_classic" android:scaleType="center" android:layout_weight="1.0" />
+</LinearLayout>

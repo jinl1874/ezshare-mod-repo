@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_default_height_material">64.0dip</dimen>
+    <dimen name="abc_text_size_subtitle_material_toolbar">16.0dip</dimen>
+    <dimen name="abc_text_size_title_material_toolbar">20.0dip</dimen>
+    <dimen name="abc_config_prefDialogWidth">580.0dip</dimen>
+    <dimen name="aviary_textSizeLarge">24.0sp</dimen>
+    <dimen name="aviary_store_detail_image_height_iap2">283.0dip</dimen>
+    <dimen name="abc_action_bar_content_inset_material">24.0dip</dimen>
+    <dimen name="abc_action_bar_default_padding_end_material">8.0dip</dimen>
+    <dimen name="abc_action_bar_default_padding_start_material">8.0dip</dimen>
+    <dimen name="aviary_focus_button_padding_left">28.0dip</dimen>
+    <dimen name="aviary_focus_button_padding_right">28.0dip</dimen>
+    <dimen name="aviary_iap_list_item_padding_bottom">5.0dip</dimen>
+    <dimen name="aviary_iap_list_item_padding_left">10.0dip</dimen>
+    <dimen name="aviary_iap_list_item_padding_right">10.0dip</dimen>
+    <dimen name="aviary_iap_list_item_padding_top">5.0dip</dimen>
+    <dimen name="aviary_iap_list_padding_top">10.0dip</dimen>
+    <dimen name="aviary_store_detail_description_size">20.0sp</dimen>
+    <dimen name="aviary_store_detail_image_right_margin">20.0dip</dimen>
+    <dimen name="aviary_store_detail_passport_banner_v_margin">20.0dip</dimen>
+    <dimen name="aviary_store_detail_subscription_size">18.0sp</dimen>
+    <dimen name="aviary_store_detail_title_size">30.0sp</dimen>
+    <dimen name="aviary_store_list_item_title_size">22.0sp</dimen>
+    <dimen name="aviary_subscription_textarea_height">200.0dip</dimen>
+    <dimen name="aviary_textSizeMedium">16.0sp</dimen>
+    <dimen name="aviary_textSizeMediumBigger">18.0sp</dimen>
+    <dimen name="aviary_textSizeSmall">14.0sp</dimen>
+</resources>

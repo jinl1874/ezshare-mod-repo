@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff0f0f0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="25.0dip" android:layout_marginTop="8.0dip">
+        <TextView android:textSize="@dimen/txt_fourteen" android:textColor="#ff8c8c8c" android:gravity="center" android:id="@id/search_return" android:layout_width="50.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="5.0dip" android:text="@string/cancel" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <RelativeLayout android:background="@drawable/search_input_corners_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_toLeftOf="@id/search_return" android:layout_centerVertical="true">
+            <TextView android:id="@id/search_icon" android:background="@drawable/search" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginLeft="10.0dip" android:layout_centerVertical="true" />
+            <TextView android:id="@id/clear_input" android:background="@drawable/cancel" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginRight="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <EditText android:textSize="@dimen/txt_fourteen" android:textColor="#ff000000" android:gravity="center_vertical" android:id="@id/search_input" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:hint="@string/search_works" android:singleLine="true" android:layout_toLeftOf="@id/clear_input" android:layout_toRightOf="@id/search_icon" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RadioGroup android:orientation="horizontal" android:id="@id/search_radiogroup" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_marginLeft="25.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="65.0dip">
+        <RadioButton android:textSize="@dimen/txt_fourteen" android:textColor="@drawable/search_text_color" android:id="@id/search_works" android:checked="true" android:text="@string/works" style="@style/SearchTabLeft" />
+        <RadioButton android:textSize="@dimen/txt_fourteen" android:textColor="@drawable/search_text_color" android:id="@id/search_author" android:checked="false" android:text="@string/author" style="@style/SearchTabMid" />
+        <RadioButton android:textSize="@dimen/txt_fourteen" android:textColor="@drawable/search_text_color" android:id="@id/search_tag" android:checked="false" android:text="@string/tag" style="@style/SearchTabMid" />
+        <RadioButton android:textSize="@dimen/txt_fourteen" android:textColor="@drawable/search_text_color" android:id="@id/search_activity" android:checked="false" android:text="@string/activity" style="@style/SearchTabRight" />
+    </RadioGroup>
+    <LinearLayout android:gravity="top" android:orientation="horizontal" android:id="@id/search_detail_layout" android:background="#fff7f9fc" android:paddingTop="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="8.0dip">
+        <TextView android:background="@drawable/search_bg" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="25.0dip" android:layout_marginTop="2.0dip" />
+        <TextView android:textSize="@dimen/txt_fourteen" android:textColor="#ff000000" android:gravity="center_vertical" android:id="@id/search_detail" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_marginLeft="5.0dip" android:text="" android:singleLine="true" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/search_result_list" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" />
+</LinearLayout>

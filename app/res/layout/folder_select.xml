@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/select_pic_topbar" layout="@layout/select_pic_topbar" />
+    <View android:id="@id/top_line" android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/select_pic_topbar" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/content_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom_bar" android:layout_below="@id/top_line">
+        <GridView android:id="@id/fold_gridview" android:background="#ffe8e8e8" android:layout_width="wrap_content" android:layout_height="fill_parent" android:stretchMode="columnWidth" android:numColumns="1" android:layout_weight="2.0" style="@style/PhotoGridLayout" />
+        <LinearLayout android:orientation="vertical" android:id="@id/pic_gridview_linearlayout" android:padding="3.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/big_imageview" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ListView android:id="@id/img_gridview" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@null" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

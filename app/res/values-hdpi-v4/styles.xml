@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AviaryStoreBuyButtonTextStyle" parent="@style/AviaryWidget.TextView">
+        <item name="android:textAppearance">?aviaryTextAppearanceSmall</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/aviary_store_buy_button_text_color</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="aviary_typeface">?aviaryFontRegular</item>
+    </style>
+    <style name="Base.Widget.AppCompat.DrawerArrowToggle" parent="@style/Base.Widget.AppCompat.DrawerArrowToggle.Common">
+        <item name="drawableSize">24.0dip</item>
+        <item name="gapBetweenBars">3.3299866dip</item>
+        <item name="barLength">18.659973dip</item>
+    </style>
+    <style name="InternalStoreDetailLayout">
+        <item name="android:descendantFocusability">blocksDescendants</item>
+    </style>
+</resources>

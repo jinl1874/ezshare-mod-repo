@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_pintu_template_choose" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/btn_pintu_laststyle" android:background="@drawable/btn_turn_left_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <RelativeLayout android:gravity="center" android:id="@id/template_layout_view" android:background="@color/lucency" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="1.0dip" android:layout_marginRight="1.0dip" android:layout_toLeftOf="@id/btn_pintu_nextstyle" android:layout_toRightOf="@id/btn_pintu_laststyle" android:layout_above="@id/bottom_line" />
+    <Button android:id="@id/btn_pintu_nextstyle" android:background="@drawable/btn_turn_right_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="1.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:id="@id/bottom_line" android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="1.0dip" android:layout_above="@id/pintu_function" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/pintu_function" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <FrameLayout android:id="@id/layout_pintu_two_pic_choose" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <HorizontalScrollView android:id="@id/two_pic" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <LinearLayout android:orientation="horizontal" android:id="@id/tmall" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageButton android:id="@id/two_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_2_2" />
+                    <ImageButton android:id="@id/two_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_2_1" />
+                    <ImageButton android:id="@id/two_three" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_2_6" />
+                    <ImageButton android:id="@id/two_four" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_2_3" />
+                    <ImageButton android:id="@id/two_five" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_2_4" />
+                    <ImageButton android:id="@id/two_six" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_2_5" />
+                </LinearLayout>
+            </HorizontalScrollView>
+        </FrameLayout>
+        <FrameLayout android:id="@id/layout_pintu_three_pic_choose" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <HorizontalScrollView android:id="@id/three_pic" android:background="#fff7f9fc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <LinearLayout android:orientation="horizontal" android:id="@id/tmall3" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageButton android:id="@id/three_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_1" />
+                    <ImageButton android:id="@id/three_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_6" />
+                    <ImageButton android:id="@id/three_three" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_11" />
+                    <ImageButton android:id="@id/three_four" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_2" />
+                    <ImageButton android:id="@id/three_five" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_10" />
+                    <ImageButton android:id="@id/three_six" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_9" />
+                    <ImageButton android:id="@id/three_seven" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_13" />
+                    <ImageButton android:id="@id/three_eight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_3_12" />
+                </LinearLayout>
+            </HorizontalScrollView>
+        </FrameLayout>
+        <FrameLayout android:id="@id/layout_pintu_four_pic_choose" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <HorizontalScrollView android:id="@id/four_pic" android:background="#fff7f9fc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <LinearLayout android:orientation="horizontal" android:id="@id/tmall2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageButton android:id="@id/four_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_1" />
+                    <ImageButton android:id="@id/four_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_2" />
+                    <ImageButton android:id="@id/four_three" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_3" />
+                    <ImageButton android:id="@id/four_four" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_4" />
+                    <ImageButton android:id="@id/four_five" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_5" />
+                    <ImageButton android:id="@id/four_six" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_6" />
+                    <ImageButton android:id="@id/four_seven" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_7" />
+                    <ImageButton android:id="@id/four_eight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_9" />
+                    <ImageButton android:id="@id/four_nine" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_10" />
+                    <ImageButton android:id="@id/four_ten" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/thumb_template_layout_4_11" />
+                </LinearLayout>
+            </HorizontalScrollView>
+        </FrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/magazine_title_bg" android:paddingLeft="@dimen/padding_forty" android:paddingRight="@dimen/padding_forty" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0dip" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_six" android:text="@string/magazine_cover_thumb_text" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_fifty" android:text="@string/magazine_cover_thumb_desc" />
+    <ImageView android:id="@id/magazine_cover_image" android:background="@drawable/image_border_selector" android:layout_width="fill_parent" android:layout_height="180.0dip" android:src="@drawable/magazine_cover_add" android:scaleType="fitCenter" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/magazine_cover_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_sixty_five">
+        <Button android:id="@id/magazine_cover_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/padding_fifty" android:text="@string/ok" style="@style/pop_menu_button_style" />
+        <Button android:id="@id/magazine_cover_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" style="@style/pop_menu_button_style" />
+    </LinearLayout>
+</LinearLayout>

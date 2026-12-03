@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/select_pic_topbar" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.lzeal.ezshare.view.GobackView android:gravity="center_vertical" android:id="@id/pic_back" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+    <TextView android:textSize="22.0dip" android:textColor="#ff2e6b96" android:gravity="center" android:id="@id/pic_center_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/album_name" android:singleLine="true" android:layout_centerInParent="true" />
+    <Button android:id="@id/btn_save" android:visibility="gone" android:layout_marginRight="@dimen/top_bar_common_margin_value" android:text="@string/saveandshare" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/my_ezshare_button" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/next_ll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginRight="8.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <TextView android:textSize="13.0dip" android:textColor="#ff546e7a" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/next" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="35.0dip" android:text="下一步" />
+        <ImageView android:id="@id/next_view" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/next_bg" />
+    </LinearLayout>
+</RelativeLayout>

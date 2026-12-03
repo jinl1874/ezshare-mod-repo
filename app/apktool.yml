@@ -1,0 +1,34 @@
+version: 2.9.3
+apkFileName: ezshare_std.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 17
+  targetSdkVersion: 29
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 1102
+  versionName: 1.0.1
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  LICENSE-2.0.txt: 8
+  README.txt: 8
+  com/j256/ormlite/android/LICENSE.txt: 8
+  com/j256/ormlite/android/README.txt: 8
+  com/j256/ormlite/android/VERSION.txt: 0
+  com/j256/ormlite/core/LICENSE.txt: 8
+  com/j256/ormlite/core/README.txt: 8
+  com/j256/ormlite/core/VERSION.txt: 0
+  config/config.properties: 8
+  org/apache/http/entity/mime/version.properties: 8
+  org/jsoup/nodes/entities-base.properties: 8
+  org/jsoup/nodes/entities-full.properties: 8
+doNotCompress:
+- png

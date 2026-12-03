@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/sysedittopview" layout="@layout/select_pic_topbar" />
+    <View android:id="@id/main_view1" android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_below="@id/sysedittopview" />
+    <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginRight="9.0dip" android:layout_below="@id/main_view1">
+        <TableLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:stretchColumns="1" android:shrinkColumns="1">
+            <TextView android:textSize="18.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="6.0dip" android:text="更多设置" />
+            <TableRow android:gravity="center" android:id="@id/tudur_setting" android:background="@drawable/preference_first_item" android:clickable="true" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="图朵设置" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/ezshare_setting" android:background="@drawable/preference_last_item" android:clickable="true">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="易享派设置" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TextView android:textSize="18.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="6.0dip" android:text="图朵小技巧" />
+            <TableRow android:gravity="center" android:id="@id/tudur_help" android:background="@drawable/preference_single_item" android:clickable="true">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="图朵帮助页" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TextView android:textSize="18.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="6.0dip" android:text="其他" />
+            <TableRow android:gravity="center" android:id="@id/st_clean_cache" android:background="@drawable/preference_first_item" android:layout_marginBottom="1.0px">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="@string/clear_cache" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/check_update" android:background="@drawable/preference_item">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="检查更新" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+            <TableRow android:gravity="center" android:id="@id/exit_tudur" android:background="@drawable/preference_last_item">
+                <TextView android:textSize="15.0dip" android:textColor="@color/text_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" android:text="退出图朵" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:src="@drawable/setting_arrow" android:scaleType="fitEnd" android:layout_span="3" />
+            </TableRow>
+        </TableLayout>
+    </ScrollView>
+</RelativeLayout>

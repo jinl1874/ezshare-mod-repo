@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff5f5f5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/comment_top" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_alignParentTop="true">
+        <com.lzeal.ezshare.view.GobackView android:id="@id/btn_favor_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffc11924" android:id="@id/favor_title" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="送花的人" android:layout_centerInParent="true" style="@style/top_bar_title_txt" />
+    </RelativeLayout>
+    <View android:id="@id/comment_title_line" android:background="#ffe7e7e7" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/comment_top" />
+    <com.tudur.ui.activity.magazine.classic.BorderScrollView android:id="@id/like_scroll" android:background="#fff5f5f5" android:scrollbars="vertical" android:fadingEdge="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:gravity="top" android:orientation="vertical" android:id="@id/like_layout" android:background="#fff5f5f5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tudur.ui.activity.magazine.classic.BorderScrollView>
+</LinearLayout>

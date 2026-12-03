@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TabHost android:id="@android:id/tabhost" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TabWidget android:id="@android:id/tabs" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <RelativeLayout android:id="@id/layout_top" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <RadioGroup android:gravity="center" android:orientation="horizontal" android:id="@id/load_radiogroup" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerInParent="true">
+                    <RadioButton android:textSize="16.0dip" android:textColor="@drawable/m3_tab_text" android:id="@id/radio_downloading" android:checked="true" android:text="@string/downloding_title" style="@style/MainTabLeft" />
+                    <RadioButton android:textSize="16.0dip" android:textColor="@drawable/m3_tab_text" android:id="@id/radio_download_finish" android:checked="false" android:text="@string/downlod_finish_title" style="@style/MainTabRight" />
+                </RadioGroup>
+                <TextView android:textSize="19.0sp" android:textColor="#FF2E6B96" android:textStyle="bold" android:id="@id/edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="@string/text_edit" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="19.0sp" android:textColor="#FF2E6B96" android:textStyle="bold" android:id="@id/clean" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="@string/pop_clear" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                <com.lzeal.ezshare.view.GobackView android:id="@id/btn_back" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/pop_select" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/spinner_checked_img_selector" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="19.0sp" android:textColor="#FF2E6B96" android:textStyle="bold" android:id="@id/all_select" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.0dip" android:text="@string/select_all" android:layout_toLeftOf="@id/pop_select" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <FrameLayout android:id="@android:id/tabcontent" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        </LinearLayout>
+    </TabHost>
+</LinearLayout>

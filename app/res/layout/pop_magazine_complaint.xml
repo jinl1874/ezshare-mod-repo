@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_e5e5e5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <com.lzeal.ezshare.view.GobackView android:gravity="center" android:id="@id/magazine_complaint_back" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/gray" android:gravity="bottom" android:paddingLeft="@dimen/padding_fifty" android:paddingTop="@dimen/header_footer_internal_padding" android:paddingBottom="@dimen/padding_five" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/magazine_complaint_project" />
+    <View android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="0.100000024dip" />
+    <com.tudur.view.CheckedViewLayout android:orientation="horizontal" android:id="@id/magazine_complaint_layout1" android:background="@color/white" android:paddingLeft="@dimen/padding_fifty" android:paddingRight="@dimen/padding_forty" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0dip" android:textColor="@color/gray" android:gravity="center_vertical" android:tag="text" android:layout_width="fill_parent" android:layout_height="42.0dip" android:text="@string/magazine_complaint_project1" android:layout_toLeftOf="@id/magazine_complaint_checked1" />
+            <ImageView android:id="@id/magazine_complaint_checked1" android:tag="icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/complaint_checked_img_selector" android:scaleType="fitCenter" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </com.tudur.view.CheckedViewLayout>
+    <View android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="0.100000024dip" />
+    <com.tudur.view.CheckedViewLayout android:orientation="horizontal" android:id="@id/magazine_complaint_layout2" android:background="@color/white" android:paddingLeft="@dimen/padding_fifty" android:paddingRight="@dimen/padding_forty" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0dip" android:textColor="@color/gray" android:gravity="center_vertical" android:tag="text" android:layout_width="fill_parent" android:layout_height="42.0dip" android:text="@string/magazine_complaint_project2" android:layout_toLeftOf="@id/magazine_complaint_checked2" />
+            <ImageView android:id="@id/magazine_complaint_checked2" android:tag="icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/complaint_checked_img_selector" android:scaleType="fitCenter" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </com.tudur.view.CheckedViewLayout>
+    <View android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="0.100000024dip" />
+    <com.tudur.view.CheckedViewLayout android:orientation="horizontal" android:id="@id/magazine_complaint_layout3" android:background="@color/white" android:paddingLeft="@dimen/padding_fifty" android:paddingRight="@dimen/padding_forty" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0dip" android:textColor="@color/gray" android:gravity="center_vertical" android:tag="text" android:layout_width="fill_parent" android:layout_height="42.0dip" android:text="@string/magazine_complaint_project3" android:layout_toLeftOf="@id/magazine_complaint_checked3" />
+            <ImageView android:id="@id/magazine_complaint_checked3" android:tag="icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/complaint_checked_img_selector" android:scaleType="fitCenter" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </com.tudur.view.CheckedViewLayout>
+    <View android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="0.100000024dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/gray" android:gravity="bottom" android:paddingLeft="@dimen/padding_fifty" android:paddingTop="@dimen/header_footer_internal_padding" android:paddingBottom="@dimen/padding_six" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/magazine_complaint_desc" />
+    <EditText android:textSize="16.0dip" android:textColor="@color/gray" android:gravity="top" android:id="@id/magazine_complaint_desc" android:background="@color/white" android:paddingLeft="@dimen/padding_fifty" android:paddingTop="@dimen/padding_eight" android:paddingRight="@dimen/padding_fifty" android:paddingBottom="@dimen/padding_eight" android:layout_width="fill_parent" android:layout_height="120.0dip" android:maxLength="800" />
+    <EditText android:textSize="16.0dip" android:textColor="@color/gray" android:id="@id/magazine_complaint_pnumber" android:background="@color/white" android:paddingLeft="@dimen/padding_fifty" android:paddingRight="@dimen/padding_fifty" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginTop="@dimen/padding_fifty" android:hint="@string/hint_please_input_pnumber" android:phoneNumber="true" />
+    <Button android:textSize="16.0dip" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/magazine_complaint_submit" android:background="@drawable/btn_submit_corner_red" android:paddingLeft="@dimen/padding_sixty_five" android:paddingRight="@dimen/padding_sixty_five" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_fifty" android:text="@string/text_submit" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.lzeal.ezshare.imageview.share.MyPager android:id="@id/netimg_pager" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/img_preview_bg2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/layout_top" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <com.lzeal.ezshare.view.GobackView android:id="@id/img_prview_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/top_bar_common_margin_value" android:layout_centerVertical="true" />
+        <TextView android:textSize="22.0dip" android:textColor="#ff2e6b96" android:gravity="center" android:id="@id/ez_gallery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/album_name" android:singleLine="true" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/img_preview_info" android:background="#fff7f9fc" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="@dimen/top_bar_common_margin_value" android:src="@drawable/pop_properties_click" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <View android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/layout_bottom" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentBottom="true">
+        <View android:id="@id/lineview" android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="55.0dip" android:layout_below="@id/lineview" android:layout_alignParentBottom="true">
+            <RelativeLayout android:gravity="center" android:id="@id/img_down" android:paddingTop="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.lzeal.ezshare.share.MyFunctionButton android:textSize="14.0dip" android:textColor="#ff37474f" android:gravity="center" android:id="@id/img_prview_download" android:background="@null" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/download" android:drawableTop="@drawable/image_save1" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

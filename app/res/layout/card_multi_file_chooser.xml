@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <ImageView android:id="@id/multi_file_close" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/umeng_update_close_bg_normal" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:id="@id/file_list_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/muilti_file_select" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/multi_file_ok" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/confirm_click" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="0.8000001dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/multi_folder_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/current_folder" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <RelativeLayout android:id="@id/back_and_add" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <Button android:textSize="16.0dip" android:textColor="@color/text_setting" android:id="@id/back_to_parent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="@string/return_to_parent" android:layout_centerVertical="true" style="@style/my_ezshare_imageview" />
+    </RelativeLayout>
+    <View android:id="@id/file_line1" android:background="@drawable/file_line" android:layout_width="fill_parent" android:layout_height="0.6dip" android:layout_below="@id/back_and_add" />
+    <ListView android:id="@id/file_list" android:fadingEdge="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:divider="@drawable/file_line" android:dividerHeight="0.30000007dip" android:layout_above="@id/file_line2" android:layout_below="@id/file_line1" />
+</LinearLayout>

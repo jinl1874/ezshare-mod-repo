@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/xlistview_header_content" android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <RelativeLayout android:gravity="center" android:orientation="vertical" android:id="@id/xlistview_header_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:gravity="center" android:id="@id/xlistview_header_hint_textview" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/xlistview_header_hint_normal" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff546e7a" android:gravity="center" android:id="@id/xlistview_header_time" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_five" android:text="2014/11/24 23:56:35" android:layout_below="@id/xlistview_header_hint_textview" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/xlistview_header_arrow" android:layout_width="51.0dip" android:layout_height="51.0dip" android:layout_centerInParent="true" />
+        <ProgressBar android:id="@id/xlistview_header_progressbar" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="?android:attr/progressBarStyleSmall" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/xlistview_header_shadow" android:background="@drawable/shadow_refresh_header" android:layout_width="fill_parent" android:layout_height="8.0dip" android:layout_marginTop="-8.0dip" />
+</LinearLayout>

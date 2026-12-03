@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/dialog_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/bottom_layout" android:background="@drawable/textview_background" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_alignParentBottom="true">
+        <TextView android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="大西北之行" android:singleLine="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.lzeal.ezshare.view.MTouchInterceptGridView android:id="@id/gv_special_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:layout_marginTop="10.0dip" android:horizontalSpacing="5.0dip" android:verticalSpacing="10.0dip" android:numColumns="3" />
+    <ImageButton android:id="@id/delete_speclia" android:background="@drawable/delete_special" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_alignParentRight="true" />
+</RelativeLayout>

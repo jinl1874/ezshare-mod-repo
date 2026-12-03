@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="#ff37474f" android:gravity="center_vertical" android:id="@id/share_edit_address" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:singleLine="true" android:layout_toLeftOf="@id/share_select_address" android:layout_centerVertical="true" />
+    <CheckBox android:id="@id/share_select_address" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/share_checked_selector" android:layout_alignTop="@id/share_edit_address" android:layout_alignBottom="@id/share_edit_address" android:layout_alignParentRight="true" />
+</RelativeLayout>

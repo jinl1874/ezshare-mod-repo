@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff7f9fc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="2.0dip" />
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="19.0dip" android:textColor="#ff2e6b96" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/my_album" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <View android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <android.support.v4.view.ViewPager android:id="@id/main_exhibition" android:background="@drawable/exhibition_back_style" android:layout_width="fill_parent" android:layout_height="240.0dip" />
+        <ImageView android:id="@id/main_exhibition_default" android:background="@drawable/exhibition_back_style" android:padding="1.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="240.0dip" android:scaleType="centerInside" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/exhibition_back_style" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/mydocument_title" android:padding="3.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="19.0dip" android:textColor="#ff2e6b96" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_album" />
+            <TextView android:textSize="19.0dip" android:textColor="#ff2e6b96" android:id="@id/main_album_fname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="12" />
+            <TextView android:textSize="19.0dip" android:textColor="#ff2e6b96" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=")" />
+        </LinearLayout>
+        <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/history_webpage_title" android:padding="4.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="19.0dip" android:textColor="#ff2e6b96" android:id="@id/history_webpage_titletext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/my_vmook" android:layout_centerInParent="true" />
+            <com.lzeal.ezshare.share.MoreView android:id="@id/history_webpage_more" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/top_bar_common_margin_value" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="#ffdce4ec" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <GridView android:scrollbarStyle="outsideOverlay" android:id="@id/main_album_grid" android:paddingLeft="2.0dip" android:paddingTop="2.0dip" android:paddingRight="2.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:horizontalSpacing="0.0dip" android:verticalSpacing="0.0dip" android:stretchMode="columnWidth" android:numColumns="4" android:fastScrollEnabled="true" style="@style/PhotoGridLayout" />
+    </LinearLayout>
+</LinearLayout>
